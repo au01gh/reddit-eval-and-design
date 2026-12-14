@@ -1,4 +1,4 @@
-# Reddit-eval-and-design
+# reddit-eval-and-design
 
 Evaluation of two features from Reddit.com and created a new design
 
